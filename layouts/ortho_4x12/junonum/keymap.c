@@ -379,6 +379,8 @@ bool music_mask_user(uint16_t keycode) {
         // rgblight_sethsv_noeeprom(10, 255, 140);
         // Emerald, for Raime
         rgblight_sethsv_noeeprom(100, 255, 100);
+        // Yellow for the keyset PBS Aperture Priority
+        // rgblight_sethsv_noeeprom(25, 255, 170);
         // Ruby
         // rgblight_sethsv_noeeprom(253, 255, 140);
         
