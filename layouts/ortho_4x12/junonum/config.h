@@ -19,7 +19,7 @@
 */
 #define MIDI_BASIC
 
-#ifdef KEYBOARD_planck_ez
+#ifdef KEYBOARD_zsa_planck_ez
    #define ORYX_CONFIGURATOR
    #define PLANCK_EZ_LED_LOWER 3
    #define PLANCK_EZ_LED_RAISE 4
